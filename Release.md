@@ -5,12 +5,12 @@ Erst mal einen Account anlegen: https://issues.sonatype.org/secure/Signup!defaul
 
 $HOME/.sbt/(sbt-version)/sonatype.sbt
 
-`
-credentials += Credentials("Sonatype Nexus Repository Manager",
+
+    credentials += Credentials("Sonatype Nexus Repository Manager",
         "oss.sonatype.org",
         "(Sonatype user name)",
         "(Sonatype password)")
-`
+
 
 
 
